@@ -19,8 +19,13 @@
   .hero .grid2{grid-template-columns:1fr 1.15fr}
   .hero .framed{aspect-ratio:16/10}
   .hero .vz{position:relative;z-index:2;width:100%;height:100%;overflow:hidden;background:#000}
-  .hero .vz video{transform:scale(1.35);transform-origin:56% 52%}
-  .soru .gap{position:relative;z-index:2;background:var(--zemin);padding:clamp(50px,6vw,90px) 0;margin:clamp(110px,13vw,200px) 0}
+  .hero .vz video{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+  .hero .vz video.on{opacity:1}
+  .hero .vz video.a{transform:scale(1.35);transform-origin:56% 52%}
+  .hero .vz video.b{transform:scale(1.12)}
+  .hero .vcap{position:absolute;left:0;bottom:0;z-index:3;background:var(--zemin);padding:8px 14px 6px 0;font-size:12px}
+  .hero .vcap b{font-weight:500;display:none}.hero .vcap b.on{display:inline}
+  .soru .gap{position:relative;z-index:2;background:var(--zemin);padding:clamp(50px,6vw,90px) 0;margin:clamp(50px,6vw,100px) 0}
   .soru .gap .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
   @media(max-width:860px){.soru .gap .wrap{grid-template-columns:1fr}.hero .grid2,.arac .grid2{grid-template-columns:1fr}}
   .arac .grid2{grid-template-columns:1fr 1fr;align-items:start}
@@ -72,7 +77,11 @@
     </div>
     <div class="framed" style="--fa:var(--limon);--fb:var(--camgobegi);--fc:var(--pembe)">
       <span class="side"></span>
-      <div class="vz"><video src="/assets/site/video/hero_gr19.mp4" poster="/assets/site/video/hero_gr19_poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="media270 LED aracı Giresun'da otoyolda, ekran yanıyor"></video></div>
+      <div class="vz">
+        <video class="a on" src="/assets/site/video/hero_gr19.mp4" poster="/assets/site/video/hero_gr19_poster.webp" autoplay muted playsinline preload="auto" aria-label="media270 LED aracı Giresun'da otoyolda, ekran yanıyor"></video>
+        <video class="b" src="/assets/site/video/hero_ek01.mp4" poster="/assets/site/video/hero_ek01_poster.webp" muted playsinline preload="auto" aria-label="media270 LED aracı 29 Ekim'de Rumeli Hisarı sahil yolunda, drone görüntüsü"></video>
+        <span class="mono vcap"><b class="on">Giresun · drone</b><b>29 Ekim · Rumeli Hisarı · drone</b></span>
+      </div>
     </div>
   </div>
 </section>
@@ -89,8 +98,7 @@
 
 <!-- 3 · NASIL ÇALIŞIR -->
 <section id="nasil">
-  <div class="tape main" data-t="BRIEF GELİR → PLAN YAPILIR → ROTA ÇİZİLİR → YAYIN BAŞLAR → RAPOR GELİR" data-sep="→" style="top:5%"></div>
-  <div class="wrap" style="padding-top:clamp(60px,9vw,140px)">
+  <div class="wrap">
     <div class="mono">Nasıl çalışır · 5 adım</div>
     <ol class="steps">
       <li class="reveal"><span class="mono">01 / 05</span><h3 class="h inline"><span class="noun">Brief</span> <span class="verb">gelir.</span></h3><p>Tarih, şehir, hedef. Kısa bir mesaj yeterli.</p></li>
@@ -233,7 +241,7 @@
 <!-- 9 · TÜM TÜRKİYE -->
 <section class="turkiye">
   <div class="tape camgobegi main" data-t="İSTANBUL → GİRESUN" data-sep="→" style="top:0"></div>
-  <div class="wrap grid2" style="padding-top:clamp(120px,12.5vw,190px)">
+  <div class="wrap grid2" style="padding-top:clamp(90px,10vw,150px)">
     <div class="reveal">
       <div class="mono">Tüm Türkiye</div>
       <h2 class="h" style="margin-top:18px"><span class="noun">Rota</span><span class="verb">uzar.</span></h2>
@@ -275,5 +283,11 @@
 </footer>
 
 <script src="/assets/site/site.js"></script>
+<script>
+(function(){var v=document.querySelectorAll('.hero .vz video'),c=document.querySelectorAll('.hero .vcap b'),i=0;
+if(v.length<2)return;
+v.forEach(function(x,k){x.addEventListener('ended',function(){var n=(k+1)%v.length;v[n].currentTime=0;v[n].play();v[n].classList.add('on');x.classList.remove('on');c[k].classList.remove('on');c[n].classList.add('on');});});
+})();
+</script>
 </body>
 </html>

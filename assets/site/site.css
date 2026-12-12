@@ -16,7 +16,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--zemin);color:var(--yazi);font-family:var(--bold);
+body{overflow-x:clip;margin:0;background:var(--zemin);color:var(--yazi);font-family:var(--bold);
   background-image:radial-gradient(circle,#ffffff14 1.5px,transparent 2px);background-size:8px 8px;
   -webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
@@ -39,7 +39,7 @@ a{color:inherit}
 
 /* ---------- düzen ---------- */
 .wrap{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-section{position:relative;overflow:hidden;padding:clamp(80px,11vw,170px) 0}
+section{position:relative;overflow-x:clip;overflow-y:visible;padding:clamp(56px,7vw,110px) 0}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
 @media(max-width:860px){.grid2{grid-template-columns:1fr}}
 
@@ -125,9 +125,9 @@ section{position:relative;overflow:hidden;padding:clamp(80px,11vw,170px) 0}
 
 /* ---------- iletişim / çapraz bölme ---------- */
 .capraz{padding-bottom:0}
-.capraz .alt{position:relative;background:var(--limon);color:var(--zemin);margin-top:clamp(60px,8vw,120px);padding:calc(20.3vw + var(--tape-h) + clamp(36px,4vw,64px)) 0 clamp(70px,8vw,110px);
+.capraz .alt{position:relative;background:rgba(200,248,0,.84);color:var(--zemin);margin-top:clamp(60px,8vw,120px);padding:calc(20.3vw + var(--tape-h) + clamp(36px,4vw,64px)) 0 clamp(70px,8vw,110px);
   clip-path:polygon(0 20.3vw,100% 0,100% 100%,0 100%)}
-.capraz .alt > .tape.kose{top:calc(10.15vw + 6px);opacity:1}
+.capraz .alt > .tape.kose{top:calc(10.15vw - 16px);opacity:1}
 .capraz .alt .h .noun,.capraz .alt .h .verb{color:var(--zemin)}
 .kanallar{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px}
 .kanallar a{font-family:var(--mono);font-weight:500;font-size:clamp(14px,1.3vw,18px);letter-spacing:.03em;color:var(--zemin);text-decoration:none;border-bottom:2px solid #0a0a2a55;padding-bottom:3px}
