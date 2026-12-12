@@ -18,10 +18,10 @@
     else outer.style.marginLeft = (-((i * 137) % 300)) + 'px';
     var inWall = !!el.closest('.wall');
     // arka plan şeritleri biraz daha hızlı akar, ön bantlar sakin
-    span.style.setProperty('--sure', el.dataset.sure || (inWall ? (34 + (i % 4) * 6) + 's' : '55s'));
+    span.style.setProperty('--sure', el.dataset.sure || (inWall ? (110 + (i % 4) * 15) + 's' : '140s'));
     outer.appendChild(span);
     el.appendChild(outer);
-    tapes.push({ el: outer, f: inWall ? (i % 2 ? 0.55 : 0.4) : 0.25 });
+    tapes.push({ el: outer, f: inWall ? (i % 2 ? 0.18 : 0.12) : 0.08 });
   });
 
   // 2 · Kademeli açılış: liste ve ızgara öğelerine sırayla gecikme ver.
