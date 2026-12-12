@@ -24,6 +24,9 @@
     tapes.push({ el: outer, f: inWall ? (i % 2 ? 0.18 : 0.12) : 0.08 });
   });
 
+  // PDF kaynağı gibi statik sayfalarda yalnızca bant metni doldurulur
+  if (document.documentElement.hasAttribute('data-static')) return;
+
   // 2 · Kademeli açılış: liste ve ızgara öğelerine sırayla gecikme ver.
   var groups = '.steps > li, .kanit .items > div, .kim .cards > div, .format .cards > .card, .wallgrid figure, .spec tr, .uses > *, .chips > *, .sgrid > *';
   document.querySelectorAll(groups).forEach(function (e) {
