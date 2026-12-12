@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etkinlik organizatörleri için mobil LED araç · media270</title>
+<meta name="description" content="Festival, kongre, fuar ya da konser. Etkinlikten önce şehirde, etkinlik günü alanın çevresinde; sponsorlarınıza GPS kaydı ve fotoğraflı kapanış raporu.">
+<meta property="og:title" content="media270 · Etkinlik yola çıkar.">
+<meta property="og:image" content="https://media270.com/assets/site/img/ua10.webp">
+<meta name="theme-color" content="#0A0A2A">
+<link rel="icon" type="image/svg+xml" href="/m270_icon_color.svg">
+<link rel="preload" href="/assets/site/fonts/Archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/site/fonts/InstrumentSerif-Italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/site.css">
+<style>
+  .hero{padding-top:clamp(130px,15vw,200px);min-height:92vh;display:flex;align-items:center}
+  .plaka{position:absolute;inset:0;z-index:0;background:url(/assets/site/img/ua22v.webp) center/cover;filter:grayscale(1) contrast(1.2) blur(7px);transform:scale(1.08)}
+  .plaka::after{content:"";position:absolute;inset:0;background:rgba(10,10,42,.72)}
+  .dots{position:absolute;inset:0;z-index:1;background-image:radial-gradient(circle,#ffffff14 1.5px,transparent 2px);background-size:8px 8px}
+  .sponsor .grid2{grid-template-columns:1.25fr .75fr}
+  .sponsor .h .noun{font-size:clamp(38px,5.4vw,86px)} .sponsor .h .verb{font-size:clamp(46px,6.4vw,104px)}
+  .sponsor .framed{aspect-ratio:3/4;max-width:440px;margin-left:auto}
+  .uses{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,24px);margin-top:clamp(40px,5vw,72px)}
+  .uses img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .uses .card{margin-top:0}
+  .uses .card .noun{font-size:clamp(22px,2vw,30px)}
+  @media(max-width:900px){.sponsor .grid2{grid-template-columns:1fr}.uses{grid-template-columns:1fr}.sponsor .framed{margin:0 auto}}
+  .mini{list-style:none;padding:0;margin:clamp(30px,4vw,56px) 0 0;display:flex;flex-wrap:wrap;gap:10px 14px}
+  .mini li{font-family:var(--bold);font-weight:800;font-stretch:125%;font-size:clamp(15px,1.4vw,20px);padding:.55em .9em;background:var(--yazi);color:var(--zemin)}
+  .mini li:nth-child(2){background:var(--limon)} .mini li:nth-child(3){background:var(--camgobegi)} .mini li:nth-child(4){background:var(--pembe)}
+  .mini li span{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.2em}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="logo" href="/" aria-label="media270 ana sayfa"><img src="/assets/site/m270_lockup_white.svg" alt="media270"></a>
+  <ul>
+    <li><a href="#sponsor">Sponsor raporu</a></li>
+    <li><a href="#kullanim">Kullanım</a></li>
+    <li><a href="#sahadan">Sahadan</a></li>
+    <li><a href="/">Ana sayfa</a></li>
+  </ul>
+  <a class="btn sm" href="#iletisim">Bize yazın.</a>
+</nav>
+
+<!-- 1 · KANCA (plaka) -->
+<section class="hero">
+  <div class="plaka" aria-hidden="true"></div><div class="dots" aria-hidden="true"></div>
+  <div class="tape beyaz flat" data-t="FESTİVAL · KONGRE · FUAR · KONSER" style="bottom:9%"></div>
+  <div class="tape main" data-t="ETKİNLİK YOLA ÇIKAR" data-sure="45s" style="bottom:3%"></div>
+  <div class="wrap">
+    <div class="mono">Etkinlik organizatörleri için</div>
+    <h1 class="h" style="margin-top:22px"><span class="noun">Etkinlik</span><span class="verb">yola çıkar.</span></h1>
+    <p class="lead" style="margin-top:28px">Festival, kongre, fuar ya da konser. Etkinlikten önce şehirde, etkinlik günü alanın çevresinde; ekranı yalnızca size ayrılan bir LED araç.</p>
+    <div class="btns"><a class="btn" href="#iletisim">Bize yazın.</a><a class="btn ghost" href="#sponsor">Sponsor raporu →</a></div>
+  </div>
+</section>
+
+<!-- 2 · SPONSOR -->
+<section id="sponsor" class="sponsor">
+  <div class="wall" style="--o:.13" aria-hidden="true">
+    <div class="tape" data-t="SPONSOR GÖRÜNÜRLÜĞÜ" style="top:2%"></div>
+    <div class="tape camgobegi" data-t="GPS KAYDI" style="top:20%"></div>
+    <div class="tape pembe" data-t="ROTA HARİTASI" style="top:38%"></div>
+    <div class="tape beyaz" data-t="ISI HARİTASI" style="top:56%"></div>
+    <div class="tape" data-t="FOTOĞRAFLAR" style="top:74%"></div>
+    <div class="tape camgobegi" data-t="KAPANIŞ RAPORU" style="top:92%"></div>
+  </div>
+  <div class="wrap grid2">
+    <div class="reveal">
+      <div class="mono">Sponsor raporu</div>
+      <h2 class="h" style="margin-top:18px"><span class="noun">Sponsorunuza</span><span class="verb">ne gösterirsiniz?</span></h2>
+      <p class="lead" style="margin-top:24px">Sponsor logoları ekranda döner, araç rotasını tamamlar, kapanış raporu gelir. GPS kaydı, rota haritası, ısı haritası ve fotoğraflarla sponsorlarınıza görünürlüğün kanıtını verirsiniz.</p>
+    </div>
+    <div>
+      <div class="framed r reveal" style="--fa:var(--limon);--fb:var(--pembe);--fc:var(--camgobegi)">
+        <span class="side"></span>
+        <img src="/assets/site/img/bv06.webp" alt="Arka panelde Brandverse Awards sponsor logoları" loading="lazy">
+      </div>
+      <div class="mono cap" style="text-align:right">Brandverse Awards · sponsor logoları arka panelde</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · ÜÇ KULLANIM -->
+<section id="kullanim">
+  <div class="wrap">
+    <div class="mono">Üç kullanım</div>
+    <h2 class="h" style="margin-top:18px"><span class="noun">Ekran</span><span class="verb">alana gelir.</span></h2>
+    <div class="uses">
+      <div class="reveal">
+        <img src="/assets/site/img/pk17.webp" alt="Trafikte maç ve bilet duyurusu yayınlayan LED araç" loading="lazy">
+        <div class="card"><span class="mono" style="margin:0 0 10px">01</span><span class="noun">Duyuru turu</span><p>Etkinlikten önceki günlerde hedef semtlerde, tarih ve bilet bilgisiyle.</p></div>
+      </div>
+      <div class="reveal">
+        <img src="/assets/site/img/ua10.webp" alt="Mezuniyet töreni alanında kalabalığın yanında LED araç" loading="lazy">
+        <div class="card pembe"><span class="mono" style="margin:0 0 10px">02</span><span class="noun">Alan çevresi</span><p>Etkinlik günü giriş, otopark ve bekleme alanlarında sponsor ve program yayını.</p></div>
+      </div>
+      <div class="reveal">
+        <img src="/assets/site/img/ai10.webp" alt="Etkinlik binası önünde tarih ve program bilgisi yayınlayan LED panel" loading="lazy">
+        <div class="card camgobegi"><span class="mono" style="margin:0 0 10px">03</span><span class="noun">Yön ve akış</span><p>Kapı, sahne saati, yön bilgisi; içerik gün içinde değiştirilebilir.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · SÜREÇ -->
+<section style="padding-top:0">
+  <div class="tape main" data-t="BRIEF GELİR → PLAN YAPILIR → ROTA ÇİZİLİR → YAYIN BAŞLAR → RAPOR GELİR" data-sep="→" style="top:10%"></div>
+  <div class="wrap" style="padding-top:clamp(120px,14vw,200px)">
+    <div class="mono">Süreç · 5 adım</div>
+    <ul class="mini">
+      <li>Brief <span>gelir.</span></li><li>Plan <span>yapılır.</span></li><li>Rota <span>çizilir.</span></li><li>Yayın <span>başlar.</span></li><li>Rapor <span>gelir.</span></li>
+    </ul>
+    <p class="lead" style="margin-top:28px">Tarihinizi ve şehrinizi yazmanız yeterli. Rota önerisi ve teklif e-postayla gelir. <a href="/#nasil" style="color:var(--limon)">Adımların ayrıntısı →</a></p>
+  </div>
+</section>
+
+<!-- 5 · SAHADAN -->
+<section id="sahadan">
+  <div class="wrap">
+    <div class="mono">Sahadan</div>
+    <h2 class="h" style="margin-top:18px"><span class="noun">Yayın</span><span class="verb">alanda.</span></h2>
+    <div class="wallgrid">
+      <figure class="w6 reveal"><img src="/assets/site/img/ai03.webp" alt="AI Summit etkinlik alanında LED araç" loading="lazy"><figcaption class="mono">AI Summit 2026 · İstanbul</figcaption></figure>
+      <figure class="w6 reveal"><img src="/assets/site/img/bv17.webp" alt="Brandverse Awards etkinlik alanında LED araç" loading="lazy"><figcaption class="mono">Brandverse · İstanbul</figcaption></figure>
+      <figure class="w6 reveal"><img src="/assets/site/img/ua05.webp" alt="BAU mezuniyet töreninde Ülker Arena önünde LED araç" loading="lazy"><figcaption class="mono">BAU Mezuniyet · Ülker Arena</figcaption></figure>
+      <figure class="w6 reveal"><img src="/assets/site/img/tg01.webp" alt="Tercih Günleri'nde Boğaz kıyısında LED araç" loading="lazy"><figcaption class="mono">Tercih Günleri · BAU</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · KAPANIŞ -->
+<section id="iletisim" class="capraz">
+  <div class="wall" style="--o:.13" aria-hidden="true">
+    <div class="tape" data-t="BİR TARİHİNİZ VAR MI?" style="top:4%"></div>
+    <div class="tape pembe" data-t="TARİH · ŞEHİR" style="top:24%"></div>
+    <div class="tape camgobegi" data-t="BİZE YAZIN" style="top:44%"></div>
+  </div>
+  <div class="alt">
+    <div class="tape beyaz" data-t="BİZE YAZIN" style="top:0;opacity:1"></div>
+    <div class="wrap">
+      <div class="mono on-neon">İletişim</div>
+      <h2 class="h" style="margin-top:18px"><span class="noun">Bir tarihiniz</span><span class="verb">var mı?</span></h2>
+      <p class="lead" style="color:var(--zemin);margin-top:22px">Tarihinizi ve şehrinizi yazın, rota önerisi ve teklif e-postayla gelir.</p>
+      <div class="kanallar">
+        <a href="mailto:teklif@media270.com">teklif@media270.com</a>
+        <a href="https://wa.me/905363681824" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/media_270/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="/assets/site/m270_lockup_white.svg" alt="media270">
+    <div class="mono">270 Derece Medya İletişim Reklamcılık ve Organizasyon Tic. Ltd. Şti. · Şişli, İstanbul
+      <a href="/">Ana sayfa</a><a href="/tanitim/">Tanıtım dosyası</a><a href="/gizlilik/">Gizlilik</a></div>
+  </div>
+</footer>
+
+<script src="/assets/site/site.js"></script>
+</body>
+</html>
