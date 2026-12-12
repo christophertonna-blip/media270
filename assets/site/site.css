@@ -52,10 +52,12 @@ section{position:relative;overflow:hidden;padding:clamp(80px,11vw,170px) 0}
 .tape.pembe{background:var(--pembe)} .tape.camgobegi{background:var(--camgobegi)} .tape.beyaz{background:var(--yazi)}
 .tape.lacivert{background:var(--zemin);color:var(--yazi)}
 .tape > span{flex:none;display:inline-block;padding-left:.4em;animation:kay var(--sure,60s) linear infinite}
+.tape > .k{padding-left:0;animation:none;will-change:transform}
+.tape > .k > span{display:inline-block;animation:kay var(--sure,60s) linear infinite;will-change:transform}
 @keyframes kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .wall{position:absolute;inset:0;z-index:0;pointer-events:none}
 .wall .tape{opacity:var(--o,.09)}
-@media (prefers-reduced-motion:reduce){.tape > span{animation:none}}
+@media (prefers-reduced-motion:reduce){.tape > span,.tape > .k > span{animation:none}}
 
 /* ---------- menü ---------- */
 .nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;
@@ -123,8 +125,9 @@ section{position:relative;overflow:hidden;padding:clamp(80px,11vw,170px) 0}
 
 /* ---------- iletişim / çapraz bölme ---------- */
 .capraz{padding-bottom:0}
-.capraz .alt{position:relative;background:var(--limon);color:var(--zemin);margin-top:clamp(60px,8vw,120px);padding:clamp(110px,14vw,220px) 0 clamp(70px,8vw,110px);
+.capraz .alt{position:relative;background:var(--limon);color:var(--zemin);margin-top:clamp(60px,8vw,120px);padding:calc(20.3vw + var(--tape-h) + clamp(36px,4vw,64px)) 0 clamp(70px,8vw,110px);
   clip-path:polygon(0 20.3vw,100% 0,100% 100%,0 100%)}
+.capraz .alt > .tape.kose{top:calc(10.15vw + 6px);opacity:1}
 .capraz .alt .h .noun,.capraz .alt .h .verb{color:var(--zemin)}
 .kanallar{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px}
 .kanallar a{font-family:var(--mono);font-weight:500;font-size:clamp(14px,1.3vw,18px);letter-spacing:.03em;color:var(--zemin);text-decoration:none;border-bottom:2px solid #0a0a2a55;padding-bottom:3px}
@@ -136,6 +139,27 @@ section{position:relative;overflow:hidden;padding:clamp(80px,11vw,170px) 0}
 .foot .mono a{color:var(--yazi2);text-decoration:none;margin-left:18px}
 .foot .mono a:hover{color:var(--limon)}
 
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.wall{will-change:transform}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
+/* başlık: isim önce, italik fiil ardından gelir */
+.reveal .h .verb,.reveal.h .verb{display:inline-block;opacity:0;transform:translateX(-22px);transition:opacity .8s ease .28s,transform .8s cubic-bezier(.2,.7,.2,1) .28s}
+.reveal.in .h .verb,.reveal.in.h .verb{opacity:1;transform:none}
+.h:not(.inline) .verb{display:block}
+/* çerçeveli foto: bantlar yerine kayarak oturur */
+.framed.reveal{opacity:1;transform:none}
+.framed.reveal img,.framed.reveal video,.framed.reveal .vz{opacity:0;transform:scale(1.04);transition:opacity .9s ease .15s,transform 1.2s cubic-bezier(.2,.7,.2,1) .15s}
+.framed.reveal.in img,.framed.reveal.in video,.framed.reveal.in .vz{opacity:1;transform:none}
+.framed.reveal::before{transform:rotate(-11.5deg) translateX(-38%);opacity:0;transition:transform 1s cubic-bezier(.2,.7,.2,1),opacity .6s}
+.framed.reveal::after{transform:rotate(-11.5deg) translateX(38%);opacity:0;transition:transform 1s cubic-bezier(.2,.7,.2,1) .1s,opacity .6s .1s}
+.framed.reveal .side{transform:translateY(30%);opacity:0;transition:transform .9s cubic-bezier(.2,.7,.2,1) .2s,opacity .6s .2s}
+.framed.reveal.in::before,.framed.reveal.in::after{transform:rotate(-11.5deg);opacity:1}
+.framed.reveal.in .side{transform:none;opacity:1}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+/* açılış: ilk ekran sayfa yüklenince sırayla gelir */
+@keyframes gir{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes girX{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
+.js .hero .mono,.js .hero .h .noun,.js .hero .lead,.js .hero .btns,.js .hero .framed{animation:gir .9s cubic-bezier(.2,.7,.2,1) both}
+.js .hero .h .verb{animation:girX .9s cubic-bezier(.2,.7,.2,1) .35s both}
+.js .hero .h .noun{animation-delay:.15s} .js .hero .lead{animation-delay:.5s} .js .hero .btns{animation-delay:.65s} .js .hero .framed{animation-delay:.3s}
+@media (prefers-reduced-motion:reduce){.js .hero *{animation:none!important}}

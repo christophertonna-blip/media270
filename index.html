@@ -18,6 +18,8 @@
   .hero{padding-top:clamp(120px,14vw,190px);min-height:100vh;display:flex;align-items:center}
   .hero .grid2{grid-template-columns:1fr 1.15fr}
   .hero .framed{aspect-ratio:16/10}
+  .hero .vz{position:relative;z-index:2;width:100%;height:100%;overflow:hidden;background:#000}
+  .hero .vz video{transform:scale(1.35);transform-origin:56% 52%}
   .soru .gap{position:relative;z-index:2;background:var(--zemin);padding:clamp(50px,6vw,90px) 0;margin:clamp(110px,13vw,200px) 0}
   .soru .gap .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:end}
   @media(max-width:860px){.soru .gap .wrap{grid-template-columns:1fr}.hero .grid2,.arac .grid2{grid-template-columns:1fr}}
@@ -78,7 +80,7 @@
     </div>
     <div class="framed" style="--fa:var(--limon);--fb:var(--camgobegi);--fc:var(--pembe)">
       <span class="side"></span>
-      <video src="/assets/site/video/hero_gr19.mp4" poster="/assets/site/video/hero_gr19_poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="media270 LED aracı Giresun'da otoyolda, ekran yanıyor"></video>
+      <div class="vz"><video src="/assets/site/video/hero_gr19.mp4" poster="/assets/site/video/hero_gr19_poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="media270 LED aracı Giresun'da otoyolda, ekran yanıyor"></video></div>
     </div>
   </div>
 </section>
@@ -137,15 +139,15 @@
         <tr><td>YAN PANEL</td><td>3,84 × 2,24 m · 1248 × 728 px</td></tr>
         <tr><td>ARKA PANEL</td><td>2,24 × 2,24 m · 728 × 728 px</td></tr>
         <tr><td>KANVAS</td><td>3224 × 728 px, tek dosya</td></tr>
-        <tr><td>PİKSEL ARALIĞI</td><td>3,08 mm</td></tr>
+        <tr><td>PİKSEL ARALIĞI</td><td>3 mm</td></tr>
       </table>
     </div>
     <div>
       <div class="framed r reveal" style="--fa:var(--pembe);--fb:var(--limon);--fc:var(--yazi)">
         <span class="side"></span>
-        <img src="/assets/site/img/tg03.webp" alt="media270 LED aracı İstanbul Boğazı kıyısında, yan ve arka panel" loading="lazy">
+        <img src="/assets/site/img/bv08.webp" alt="media270 LED aracı, yan ve arka panel birlikte yanıyor" loading="lazy">
       </div>
-      <div class="mono cap">Tercih Günleri · BAU · İstanbul</div>
+      <div class="mono cap">Brandverse · İstanbul</div>
     </div>
   </div>
 </section>
@@ -203,7 +205,7 @@
         </div>
       </div>
       <div class="reveal">
-        <img src="/assets/site/img/bv08.webp" alt="Brandverse Awards içeriği yayınlayan LED araç" loading="lazy">
+        <img src="/assets/site/img/bv09.webp" alt="Brandverse Awards içeriği yayınlayan LED araç, otel girişi" loading="lazy">
         <div class="card camgobegi">
           <span class="noun">Medya ve PR ajansları</span>
           <p>Müşterinizin açık hava planına hareket eden bir yüz ekleyin. GPS kaydı ve kapanış raporu, müşteri raporunuza doğrudan girer.</p>
@@ -263,8 +265,8 @@
 
 <!-- 9 · TÜM TÜRKİYE -->
 <section class="turkiye">
-  <div class="tape camgobegi main" data-t="İSTANBUL → GİRESUN" data-sep="→" style="top:6%"></div>
-  <div class="wrap grid2" style="padding-top:clamp(40px,6vw,90px)">
+  <div class="tape camgobegi main" data-t="İSTANBUL → GİRESUN" data-sep="→" style="top:0"></div>
+  <div class="wrap grid2" style="padding-top:clamp(120px,12.5vw,190px)">
     <div class="reveal">
       <div class="mono">Tüm Türkiye</div>
       <h2 class="h" style="margin-top:18px"><span class="noun">Rota</span><span class="verb">uzar.</span></h2>
@@ -288,7 +290,7 @@
     <div class="tape camgobegi" data-t="BİZE YAZIN" style="top:44%"></div>
   </div>
   <div class="alt">
-    <div class="tape beyaz" data-t="BİZE YAZIN" style="top:0;opacity:1"></div>
+    <div class="tape beyaz kose" data-t="BİZE YAZIN"></div>
     <div class="wrap">
       <div class="mono on-neon">İletişim</div>
       <h2 class="h" style="margin-top:18px"><span class="noun">Bize</span><span class="verb">yazın.</span></h2>
