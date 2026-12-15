@@ -1,0 +1,37 @@
+name: Tanıtım dosyası PDF (2027)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tanitim/kaynak.html'
+      - 'tanitim/img/**'
+      - 'assets/site/site.css'
+      - 'assets/site/fonts/**'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  generate-pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm install
+      - run: npm run generate:tanitim
+      - name: Commit regenerated PDF if changed
+        run: |
+          if git diff --quiet -- tanitim/media270-tanitim-dosyasi.pdf; then
+            echo "PDF unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add tanitim/media270-tanitim-dosyasi.pdf
+          git commit -m "chore: regenerate tanıtım dosyası PDF [skip ci]"
+          git push
