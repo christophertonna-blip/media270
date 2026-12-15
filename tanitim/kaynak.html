@@ -55,6 +55,8 @@
   .grid6 .mono{display:block;margin-top:10px;font-size:17px}
   .uplist{list-style:none;margin:44px 0 0;padding:0}
   .uplist li{font-size:28px;line-height:1.4;padding:16px 0 16px 46px;border-top:1px solid #ffffff22;position:relative}
+  .uplist.tight li{padding-top:10px;padding-bottom:10px}
+  .uplist.tight li::before{top:22px}
   .uplist li::before{content:"";position:absolute;left:0;top:28px;width:22px;height:22px;background:var(--limon)}
   .uplist li:nth-child(2)::before{background:var(--camgobegi)} .uplist li:nth-child(3)::before{background:var(--pembe)} .uplist li:nth-child(4)::before{background:var(--yazi)}
   .route .yol{stroke-dashoffset:0!important;animation:none!important}
@@ -286,31 +288,34 @@
 <!-- 12 İÇERİK -->
 <div class="page">
   <div class="mono pn">12 / 13 · İÇERİK</div><div class="mono url">MEDIA270.COM</div>
-  <div class="in"><div class="row" style="align-items:flex-start">
-    <div class="col">
-      <h2 class="h H m"><span class="noun">İçerik</span><span class="verb">yüklenir.</span></h2>
-      <ul class="uplist">
+  <div class="in">
+    <div class="row" style="align-items:flex-start;height:auto">
+      <div style="flex:0 0 620px"><h2 class="h H m"><span class="noun">İçerik</span><span class="verb">yüklenir.</span></h2></div>
+      <div class="col" style="padding-top:20px">
+        <ul class="uplist tight" style="margin-top:0">
         <li>Tek dosya, 3224 × 728 px: sol yan · arka · sağ yan</li>
         <li>Görsel (PNG/JPG) ya da video (MP4)</li>
         <li>Döngü 10–20 sn önerilir</li>
         <li>Okunur yazı için en küçük büyük harf yüksekliği 104 px</li>
         <li>İçerik gün içinde değiştirilebilir</li>
       </ul>
+      </div>
     </div>
-    <div style="width:720px;padding-top:40px;position:relative;z-index:2">
-      <div class="mono">Kanvas · 3224 × 728 px · tek dosya</div>
-      <svg viewBox="0 0 720 163" style="width:100%;margin-top:24px;display:block" font-family="JetBrains Mono, monospace">
-        <image href="/tanitim/img/kanvas_ai.jpg" x="0" y="0" width="720" height="163" preserveAspectRatio="none"/>
-        <rect x="1.5" y="1.5" width="277.5" height="160" fill="none" stroke="#C8F800" stroke-width="3"/>
-        <rect x="279" y="1.5" width="162" height="160" fill="none" stroke="#F82890" stroke-width="3"/>
-        <rect x="441" y="1.5" width="277.5" height="160" fill="none" stroke="#00D8F8" stroke-width="3"/>
-        <g font-size="13" font-weight="700"><rect x="8" y="8" width="112" height="22" fill="#C8F800"/><text x="14" y="24" fill="#0A0A2A">YAN A · 1248</text><rect x="285" y="8" width="96" height="22" fill="#F82890"/><text x="291" y="24" fill="#0A0A2A">ARKA · 728</text><rect x="447" y="8" width="112" height="22" fill="#00D8F8"/><text x="453" y="24" fill="#0A0A2A">YAN B · 1248</text></g>
+    <div style="width:1728px;margin-top:30px">
+      <div class="mono">Kanvas · 3224 × 728 px · tek dosya, soldan sağa</div>
+      <svg viewBox="0 0 1728 390" style="width:100%;margin-top:18px;display:block" font-family="JetBrains Mono, monospace">
+        <image href="/tanitim/img/kanvas_m270.jpg" x="0" y="0" width="1728" height="390" preserveAspectRatio="none"/>
+        <rect x="2" y="2" width="666.9" height="386" fill="none" stroke="#C8F800" stroke-width="4"/>
+        <rect x="668.9" y="2" width="390.2" height="386" fill="none" stroke="#F82890" stroke-width="4"/>
+        <rect x="1059.1" y="2" width="666.9" height="386" fill="none" stroke="#00D8F8" stroke-width="4"/>
+        <g font-size="18" font-weight="700">
+          <rect x="2" y="2" width="190" height="32" fill="#C8F800"/><text x="12" y="24" fill="#0A0A2A">YAN A · 1248 px</text>
+          <rect x="668.9" y="2" width="170" height="32" fill="#F82890"/><text x="678.9" y="24" fill="#0A0A2A">ARKA · 728 px</text>
+          <rect x="1059.1" y="2" width="190" height="32" fill="#00D8F8"/><text x="1069.1" y="24" fill="#0A0A2A">YAN B · 1248 px</text></g>
       </svg>
-      <div class="mono" style="margin:22px 0 14px"><span style="color:#C8F800">↓ Araçta</span> · AI Summit 2026 · İstanbul</div>
-      <img class="ph" src="/tanitim/img/ai30.jpg" alt="" style="height:405px;display:block">
     </div>
-  </div></div>
-  <div class="tape main" data-t="DOSYA GELİR → KONTROL EDİLİR → YÜKLENİR → YAYINDA" data-sep="→" style="bottom:70px;z-index:1"></div>
+  </div>
+  <div class="tape camgobegi main flat" data-t="DOSYA GELİR → KONTROL EDİLİR → YÜKLENİR → YAYINDA" data-sep="→" style="bottom:-14px;z-index:5"></div>
 </div>
 
 <!-- 13 KAPANIŞ -->
